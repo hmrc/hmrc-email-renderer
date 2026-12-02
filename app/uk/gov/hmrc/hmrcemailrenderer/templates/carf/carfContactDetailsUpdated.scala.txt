@@ -1,0 +1,16 @@
+@(params: Map[String, Any])You have updated your cryptoasset reporting details
+
+Dear @{params("contactName")}
+
+@if(params.contains("userBusinessName")) {You have updated the details of @{params("userBusinessName")} in the Cryptoasset Reporting Framework (CARF) service.} else {You have updated your details in the Cryptoasset Reporting Framework (CARF) service.}
+
+@if(params.contains("individual"){CARF user ID: @{params("carfId")}}
+
+Keep a copy of this email for your records.
+
+For security reasons, we have not included a link to the CARF service in this email.
+
+Why you are receiving this email
+We send a confirmation email to the contacts you provided.
+
+From the HMRC Cryptoasset Reporting Framework (CARF) service.

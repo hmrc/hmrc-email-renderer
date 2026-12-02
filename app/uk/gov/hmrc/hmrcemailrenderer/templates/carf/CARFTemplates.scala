@@ -57,6 +57,42 @@ object CARFTemplates {
       plainTemplate = txt.carfFileFailedUser.f,
       htmlTemplate = html.carfFileFailedUser.f,
       priority = Some(MessagePriority.Urgent)
-    )
+    ),
+    MessageTemplate.create(
+      templateId = "carf_rcasp_added",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = "RCASP added for cryptoasset reporting",
+      plainTemplate = txt.carfRcaspAdded.f,
+      htmlTemplate = html.carfRcaspAdded.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "carf_rcasp_updated",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = "RCASP updated for cryptoasset reporting",
+      plainTemplate = txt.carfRcaspUpdated.f,
+      htmlTemplate = html.carfRcaspUpdated.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "carf_rcasp_removed",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = "RCASP removed from cryptoasset reporting",
+      plainTemplate = txt.carfRcaspRemoved.f,
+      htmlTemplate = html.carfRcaspRemoved.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "carf_contact_details_updated",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = "You have updated your cryptoasset reporting details",
+      plainTemplate = txt.carfContactDetailsUpdated.f,
+      htmlTemplate = html.carfContactDetailsUpdated.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
   )
 }
