@@ -25,7 +25,7 @@
   <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">You have updated your details in the Cryptoasset Reporting Framework (CARF) service.</p>
 }
 
-@if(params.contains("individual")) {
+@if(params.get("isIndividual")) {
   <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">CARF user ID: @{params("carfId")}</p>
 }
 

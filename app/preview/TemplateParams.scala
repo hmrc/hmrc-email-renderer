@@ -885,7 +885,7 @@ object TemplateParams {
       "carf_contact_details_updated" -> Map(
         "contactName"      -> "Ashley Smith",
         "carfId"           -> "1234567890",
-        "individual"       -> "RCASPName",
+        "isIndividual"     -> "true",
         "userBusinessName" -> "UserBusinessName"
       ),
       "agent_mapping_invitation_template_id" -> Map(
