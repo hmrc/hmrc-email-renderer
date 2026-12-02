@@ -2,14 +2,12 @@
 
 Dear @{params("contactName")}
 
-You have removed the reporting cryptoasset service provider (RCASP) @{params("rcaspName")} in the cryptoasset reporting framework (CARF) service.
+You have removed the reporting cryptoasset service provider (RCASP) @{params("rcaspName")} from the cryptoasset reporting framework (CARF) service.
 
 RCASP
      @{params("rcaspName")}
 RCASP ID
      @{params("rcaspId")}
-
-You will use this RCASP ID in each XML cryptoasset data file you send for @{params("rcaspName")}.
 
 You will not be able to see details of or update data that you have sent for this RCASP.
 

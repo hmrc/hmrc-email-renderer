@@ -867,6 +867,27 @@ object TemplateParams {
         "rcaspName"        -> "RCASPName",
         "userBusinessName" -> "UserBusinessName"
       ),
+      "carf_rcasp_added" -> Map(
+        "contactName" -> "Ashley Smith",
+        "rcaspId"     -> "1234567890",
+        "rcaspName"   -> "RCASPName"
+      ),
+      "carf_rcasp_updated" -> Map(
+        "contactName" -> "Ashley Smith",
+        "rcaspId"     -> "1234567890",
+        "rcaspName"   -> "RCASPName"
+      ),
+      "carf_rcasp_removed" -> Map(
+        "contactName" -> "Ashley Smith",
+        "rcaspId"     -> "1234567890",
+        "rcaspName"   -> "RCASPName"
+      ),
+      "carf_contact_details_updated" -> Map(
+        "contactName"      -> "Ashley Smith",
+        "carfId"           -> "1234567890",
+        "individual"       -> "RCASPName",
+        "userBusinessName" -> "UserBusinessName"
+      ),
       "agent_mapping_invitation_template_id" -> Map(
         "name"             -> "Mr Joe Bloggs",
         "verificationLink" -> exampleLinkWithRandomId
