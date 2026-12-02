@@ -93,6 +93,6 @@ object CARFTemplates {
       plainTemplate = txt.carfContactDetailsUpdated.f,
       htmlTemplate = html.carfContactDetailsUpdated.f,
       priority = Some(MessagePriority.Urgent)
-    ),
+    )
   )
 }
