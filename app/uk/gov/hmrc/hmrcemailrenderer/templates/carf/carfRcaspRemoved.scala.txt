@@ -16,7 +16,7 @@ Keep a copy of this email for your records.
 For security reasons, we have not included a link to the CARF service in this email.
 
 Why you are receiving this email
-We send a confirmation email to the contacts you provided. We have not sent an email to the RCASP you updated.
+We send a confirmation email to the contacts you provided. We have not sent an email to the RCASP you removed.
 
 From the HMRC Cryptoasset Reporting Framework (CARF) service.
 

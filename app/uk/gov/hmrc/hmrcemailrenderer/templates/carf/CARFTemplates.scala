@@ -20,7 +20,11 @@ import uk.gov.hmrc.hmrcemailrenderer.domain.{ MessagePriority, MessageTemplate }
 import uk.gov.hmrc.hmrcemailrenderer.templates.FromAddress.govUkTeamAddress
 import uk.gov.hmrc.hmrcemailrenderer.templates.ServiceIdentifier.CARF
 
-object CARFTemplates {
+object CARFTemplates:
+
+  private val getRcaspName: Map[String, String] => String =
+    _.getOrElse("rcaspName", "")
+
   val templates: Seq[MessageTemplate] = Seq(
     MessageTemplate.create(
       templateId = "carf_registration_successful",
@@ -62,7 +66,7 @@ object CARFTemplates {
       templateId = "carf_rcasp_added",
       fromAddress = govUkTeamAddress,
       service = CARF,
-      subject = "RCASP added for cryptoasset reporting",
+      subject = s"$getRcaspName RCASP added for cryptoasset reporting",
       plainTemplate = txt.carfRcaspAdded.f,
       htmlTemplate = html.carfRcaspAdded.f,
       priority = Some(MessagePriority.Urgent)
@@ -71,7 +75,7 @@ object CARFTemplates {
       templateId = "carf_rcasp_updated",
       fromAddress = govUkTeamAddress,
       service = CARF,
-      subject = "RCASP updated for cryptoasset reporting",
+      subject = s"$getRcaspName RCASP updated for cryptoasset reporting",
       plainTemplate = txt.carfRcaspUpdated.f,
       htmlTemplate = html.carfRcaspUpdated.f,
       priority = Some(MessagePriority.Urgent)
@@ -80,7 +84,7 @@ object CARFTemplates {
       templateId = "carf_rcasp_removed",
       fromAddress = govUkTeamAddress,
       service = CARF,
-      subject = "RCASP removed from cryptoasset reporting",
+      subject = s"$getRcaspName RCASP removed from cryptoasset reporting",
       plainTemplate = txt.carfRcaspRemoved.f,
       htmlTemplate = html.carfRcaspRemoved.f,
       priority = Some(MessagePriority.Urgent)
@@ -95,4 +99,3 @@ object CARFTemplates {
       priority = Some(MessagePriority.Urgent)
     )
   )
-}

@@ -2,7 +2,7 @@
 
 Dear @{params("contactName")}
 
-You have updated the details of the reporting cryptoasset service provider (RCASP) @{params("rcaspName")} in the cryptoasset reporting framework (CARF) service.
+You have updated the details of reporting cryptoasset service provider (RCASP) @{params("rcaspName")} in the cryptoasset reporting framework (CARF) service.
 
 RCASP
      @{params("rcaspName")}
