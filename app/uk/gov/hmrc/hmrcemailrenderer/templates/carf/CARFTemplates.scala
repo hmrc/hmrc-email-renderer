@@ -22,9 +22,6 @@ import uk.gov.hmrc.hmrcemailrenderer.templates.ServiceIdentifier.CARF
 
 object CARFTemplates {
 
-  private val getRcaspName: Map[String, String] => String =
-    _.getOrElse("rcaspName", "")
-
   private val rcaspAddedSubject: Map[String, String] => String =
     _.get("rcaspName")
       .map(name => s"$name RCASP added for cryptoasset reporting")
