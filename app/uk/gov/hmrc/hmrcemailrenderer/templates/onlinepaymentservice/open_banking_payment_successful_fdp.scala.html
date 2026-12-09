@@ -24,12 +24,7 @@
     <p>
 <table width="100%" cellspacing="0" cellpadding="2px" style="text-align:left;font-size: 19px;">
     <tbody>
-        @params.get("clientName").map { clientName =>
-            <tr>
-                <th>Client</th>
-                <td>@clientName</td>
-            </tr>
-        }
+
         <tr>
             <th>Tax</th>
             <td>@params("taxType")</td>
@@ -46,6 +41,12 @@
             <th>Payment reference</th>
             <td>@params("reference")</td>
         </tr>
+        @params.get("clientName").map { clientName =>
+            <tr>
+                <th>Client</th>
+                <td>@clientName</td>
+            </tr>
+        }
         <tr>
             <th>Amount</th>
             <td>@params("amountPaid")</td>
