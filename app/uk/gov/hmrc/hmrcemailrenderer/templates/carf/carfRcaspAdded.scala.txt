@@ -1,4 +1,4 @@
-@(params: Map[String, Any])@{params("rcaspName")} RCASP added for cryptoasset reporting
+@(params: Map[String, Any])@{params("rcaspName")} added as a reporting cryptoasset service provider
 
 Dear @{params("contactName")}
 

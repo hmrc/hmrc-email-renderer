@@ -1,4 +1,4 @@
-@(params: Map[String, Any])@{params("rcaspName")} RCASP removed from cryptoasset reporting
+@(params: Map[String, Any])@{params("rcaspName")} removed as a reporting cryptoasset service provider
 
 Dear @{params("contactName")}
 

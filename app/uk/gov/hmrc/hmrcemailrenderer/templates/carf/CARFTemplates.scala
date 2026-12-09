@@ -24,8 +24,8 @@ object CARFTemplates {
 
   private val rcaspAddedSubject: Map[String, String] => String =
     _.get("rcaspName")
-      .map(name => s"$name RCASP added for cryptoasset reporting")
-      .getOrElse("RCASP added for cryptoasset reporting")
+      .map(name => s"$name added as a reporting cryptoasset service provider")
+      .getOrElse("RCASP added as a reporting cryptoasset service provider")
 
   private val rcaspUpdatedSubject: Map[String, String] => String =
     _.get("rcaspName")
@@ -34,8 +34,8 @@ object CARFTemplates {
 
   private val rcaspRemovedSubject: Map[String, String] => String =
     _.get("rcaspName")
-      .map(name => s"$name RCASP removed from cryptoasset reporting")
-      .getOrElse("RCASP removed from cryptoasset reporting")
+      .map(name => s"$name removed as a reporting cryptoasset service provider")
+      .getOrElse("RCASP removed as a reporting cryptoasset service provider")
 
   val templates: Seq[MessageTemplate] = Seq(
     MessageTemplate.create(
