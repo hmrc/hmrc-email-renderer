@@ -41,6 +41,13 @@
             <td>@params("paymentReference")</td>
         </tr>
 
+        @params.get("clientName").map { clientName =>
+          <tr>
+            <th>Client</th>
+            <td>@clientName</td>
+          </tr>
+        }
+
         @params.get("commission").map { commission =>
             <tr>
                 <th>Amount</th>

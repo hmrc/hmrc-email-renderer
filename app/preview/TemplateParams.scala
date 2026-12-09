@@ -2241,7 +2241,16 @@ object TemplateParams2 {
       "paymentReference" -> "4f3e3db2-c8e1-4db0-86ae-000bc992faa8",
       "amountPaid"       -> "123.45",
       "commission"       -> "2.55",
-      "totalPaid"        -> "126.00"
+      "totalPaid"        -> "126.00",
+    ),
+    "payment_successful_NiEuVat_with_clientName" -> Map(
+      "taxType"          -> "VAT Import One Stop Shop",
+      "taxReference"     -> "1234567890K",
+      "paymentReference" -> "4f3e3db2-c8e1-4db0-86ae-000bc992faa8",
+      "amountPaid"       -> "123.45",
+      "commission"       -> "2.55",
+      "totalPaid"        -> "126.00",
+      "clientName"       -> "John Smith"
     ),
     "payment_successful_cy" -> Map(
       "taxType"          -> "Self Assessment",
