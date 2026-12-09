@@ -1,0 +1,26 @@
+@(params: Map[String, Any])@{params("rcaspName")} added as a reporting cryptoasset service provider
+
+Dear @{params("contactName")}
+
+You have added the reporting cryptoasset service provider (RCASP) @{params("rcaspName")} to the cryptoasset reporting framework (CARF) service.
+
+RCASP
+     @{params("rcaspName")}
+RCASP ID
+     @{params("rcaspId")}
+
+You will use this RCASP ID in each XML cryptoasset data file you send for @{params("rcaspName")}.
+
+Keep a copy of this email for your records.
+
+For security reasons, we have not included a link to the CARF service in this email.
+
+What you can do next
+You can now send cryptoasset data reports for @{params("rcaspName")}.
+
+Why you are receiving this email
+We send a confirmation email to the contacts you provided. We have not sent an email to the RCASP you added.
+
+From the HMRC Cryptoasset Reporting Framework (CARF) service.
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}

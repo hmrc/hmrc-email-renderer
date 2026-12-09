@@ -21,6 +21,22 @@ import uk.gov.hmrc.hmrcemailrenderer.templates.FromAddress.govUkTeamAddress
 import uk.gov.hmrc.hmrcemailrenderer.templates.ServiceIdentifier.CARF
 
 object CARFTemplates {
+
+  private val rcaspAddedSubject: Map[String, String] => String =
+    _.get("rcaspName")
+      .map(name => s"$name added as a reporting cryptoasset service provider")
+      .getOrElse("RCASP added as a reporting cryptoasset service provider")
+
+  private val rcaspUpdatedSubject: Map[String, String] => String =
+    _.get("rcaspName")
+      .map(name => s"$name details updated for cryptoasset reporting")
+      .getOrElse("Details updated for cryptoasset reporting")
+
+  private val rcaspRemovedSubject: Map[String, String] => String =
+    _.get("rcaspName")
+      .map(name => s"$name removed as a reporting cryptoasset service provider")
+      .getOrElse("RCASP removed as a reporting cryptoasset service provider")
+
   val templates: Seq[MessageTemplate] = Seq(
     MessageTemplate.create(
       templateId = "carf_registration_successful",
@@ -56,6 +72,42 @@ object CARFTemplates {
       subject = "File failed checks for cryptoasset reporting",
       plainTemplate = txt.carfFileFailedUser.f,
       htmlTemplate = html.carfFileFailedUser.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.createWithDynamicSubject(
+      templateId = "carf_rcasp_added",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = rcaspAddedSubject,
+      plainTemplate = txt.carfRcaspAdded.f,
+      htmlTemplate = html.carfRcaspAdded.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.createWithDynamicSubject(
+      templateId = "carf_rcasp_updated",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = rcaspUpdatedSubject,
+      plainTemplate = txt.carfRcaspUpdated.f,
+      htmlTemplate = html.carfRcaspUpdated.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.createWithDynamicSubject(
+      templateId = "carf_rcasp_removed",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = rcaspRemovedSubject,
+      plainTemplate = txt.carfRcaspRemoved.f,
+      htmlTemplate = html.carfRcaspRemoved.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "carf_contact_details_updated",
+      fromAddress = govUkTeamAddress,
+      service = CARF,
+      subject = "You have updated your cryptoasset reporting details",
+      plainTemplate = txt.carfContactDetailsUpdated.f,
+      htmlTemplate = html.carfContactDetailsUpdated.f,
       priority = Some(MessagePriority.Urgent)
     )
   )
