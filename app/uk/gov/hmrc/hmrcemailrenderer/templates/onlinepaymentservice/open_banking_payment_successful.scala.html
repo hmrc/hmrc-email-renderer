@@ -40,6 +40,13 @@
             <td>@params("reference")</td>
         </tr>
 
+        @params.get("clientName").map { clientName =>
+            <tr>
+                <th>Client</th>
+                <td>@clientName</td>
+            </tr>
+        }
+
         @if(numberOfRows == 1) {
         <tr>
             <th>Tax year</th>

@@ -2233,7 +2233,8 @@ object TemplateParams2 {
     "open_banking_payment_successful_cy" -> Map(
       "taxType"    -> "Self Assessment",
       "reference"  -> "1234567890K",
-      "amountPaid" -> "123.45"
+      "amountPaid" -> "123.45",
+      "clientName" -> "Test Client"
     ),
     "payment_successful" -> Map(
       "taxType"          -> "Self Assessment",
@@ -3559,7 +3560,8 @@ object TemplateParams3 {
     "open_banking_payment_successful" -> Map(
       "taxType"    -> "Self Assessment",
       "reference"  -> "1234567890K",
-      "amountPaid" -> "£123.45"
+      "amountPaid" -> "£123.45",
+      "clientName" -> "Test Client"
     ),
     "open_banking_payment_successful_class3Ni_single" -> Map(
       "taxType"      -> "Voluntary Class 3 National Insurance",
@@ -3610,14 +3612,16 @@ object TemplateParams3 {
       "paymentScheduledDate" -> "22 October 2027",
       "datePaymentSetUp"     -> "12 October 2027",
       "reference"            -> "1234567890K",
-      "amountPaid"           -> "123.45"
+      "amountPaid"           -> "123.45",
+      "clientName"           -> "Test Client"
     ),
     "open_banking_payment_successful_fdp_cy" -> Map(
       "taxType"              -> "Self Assessment",
       "paymentScheduledDate" -> "22 October 2027",
       "datePaymentSetUp"     -> "12 October 2027",
       "reference"            -> "1234567890K",
-      "amountPaid"           -> "123.45"
+      "amountPaid"           -> "123.45",
+      "clientName"           -> "Test Client"
     ),
     "ecc_subscription_successful_cy" -> Map(
       "recipientName_FullName" -> "Jane Jones",
