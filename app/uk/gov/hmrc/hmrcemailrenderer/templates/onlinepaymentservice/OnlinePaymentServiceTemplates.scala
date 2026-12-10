@@ -61,7 +61,7 @@ object OnlinePaymentServiceTemplates {
       priority = Some(MessagePriority.Urgent)
     ),
     MessageTemplate.create(
-      templateId = "open_banking_payment_successful_niEuVatIoss_with_clientName",
+      templateId = "open_banking_payment_successful_niEuVat_with_clientName",
       fromAddress = FromAddress.noReply("HMRC Online Payments"),
       service = ServiceIdentifier.OnlinePaymentService,
       subject = "You sent a payment to HMRC",
@@ -124,7 +124,7 @@ object OnlinePaymentServiceTemplates {
       priority = Some(MessagePriority.Urgent)
     ),
     MessageTemplate.create(
-      templateId = "open_banking_payment_successful_niEuVatIoss_fdp_with_clientName",
+      templateId = "open_banking_payment_successful_niEuVat_fdp_with_clientName",
       fromAddress = FromAddress.noReply("HMRC Online Payments"),
       service = ServiceIdentifier.OnlinePaymentService,
       subject = "HMRC payment scheduled",
