@@ -61,6 +61,15 @@ object OnlinePaymentServiceTemplates {
       priority = Some(MessagePriority.Urgent)
     ),
     MessageTemplate.create(
+      templateId = "open_banking_payment_successful_niEuVat_with_clientName",
+      fromAddress = FromAddress.noReply("HMRC Online Payments"),
+      service = ServiceIdentifier.OnlinePaymentService,
+      subject = "You sent a payment to HMRC",
+      plainTemplate = txt.open_banking_payment_successful.f,
+      htmlTemplate = html.open_banking_payment_successful.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
       templateId = "open_banking_payment_successful_class3Ni_single",
       fromAddress = FromAddress.noReply("HMRC Online Payments"),
       service = ServiceIdentifier.OnlinePaymentService,
@@ -107,6 +116,15 @@ object OnlinePaymentServiceTemplates {
     ), // Open Banking payment receipts fdp
     MessageTemplate.create(
       templateId = "open_banking_payment_successful_fdp",
+      fromAddress = FromAddress.noReply("HMRC Online Payments"),
+      service = ServiceIdentifier.OnlinePaymentService,
+      subject = "HMRC payment scheduled",
+      plainTemplate = txt.open_banking_payment_successful_fdp.f,
+      htmlTemplate = html.open_banking_payment_successful_fdp.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "open_banking_payment_successful_niEuVat_fdp_with_clientName",
       fromAddress = FromAddress.noReply("HMRC Online Payments"),
       service = ServiceIdentifier.OnlinePaymentService,
       subject = "HMRC payment scheduled",
