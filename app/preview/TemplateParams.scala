@@ -2876,7 +2876,7 @@ object TemplateParams2 {
       "mrn" -> "18GB9JLC3CU1LFGVR1"
     ),
     "sezdty_notification" -> Map(
-      "mrn" -> "18GB9JLC3CU1LFGVR1",
+      "mrn"                -> "18GB9JLC3CU1LFGVR1",
       "notificationStatus" -> "seized"
     ),
     "customs_rcm_notifications" -> Map(
