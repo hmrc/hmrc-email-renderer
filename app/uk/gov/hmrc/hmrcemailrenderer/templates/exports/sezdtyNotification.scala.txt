@@ -1,0 +1,16 @@
+@(params: Map[String, Any])
+Goods under MRN @params("mrn") have been @params("notificationStatus")
+
+Dear customer
+
+Goods under export declaration, Movement Reference Number @params("mrn"), have been recorded as @params("notificationStatus") under section 139 of the Customs and Excise Management Act 1979.
+
+Your export declaration in the Customs Declaration Service (CDS) will show as ‘Declaration @params("notificationStatus")’.
+
+Why you got this email
+
+You asked to receive export notifications from CDS at this email address.
+
+From HMRC CDS Exports
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
