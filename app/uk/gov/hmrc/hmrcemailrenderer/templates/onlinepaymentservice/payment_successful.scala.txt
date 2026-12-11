@@ -7,6 +7,9 @@ Your payment has been received by HMRC.
 Tax: @params("taxType")
 Payment reference: @params("taxReference")
 Transaction reference: @params("paymentReference")
+@if(params.get("clientName").isDefined) {
+Client: @params("clientName")
+}
 @params.get("commission").map { commission =>
 Amount: @params("amountPaid")
 Card fee (non-refundable): £@commission

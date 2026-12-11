@@ -792,6 +792,7 @@ class TemplateLocatorSpec extends AnyWordSpecLike with should.Matchers with Opti
         "sdlt_submission_confirmation",
         "passengers_payment_confirmation",
         "payment_successful",
+        "payment_successful_NiEuVat_with_clientName",
         "payment_successful_cy",
         "payment_successful_parcels",
         "penaltyChargeApologies",
