@@ -1,0 +1,45 @@
+@*
+ * Copyright 2026 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@(params: Map[String, Any])
+@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(
+params,
+"Cyflwynwyd: Tystysgrif Uwch-swyddog Cyfrifyddu / Submitted: Senior Accounting Officer certificate"
+) {
+<p style="margin: 0 0 30px; font-size: 19px;">Annwyl @params("contactName"),</p>
+<p style="margin: 0 0 30px; font-size: 19px;">Mae @params("submitterName") wedi cyflwyno tystysgrif yn llwyddiannus ar ran @params("saoName"), yr Uwch-swyddog Cyfrifyddu.</p>
+<h2 style="margin: 0 0 30px; font-size: 24px;">Manylion y cyflwyniad</h2>
+<p style="margin: 0 0 30px; font-size: 19px;"><strong>Dyddiad:</strong> @params("submittedDateTime") amser yn y DU<br><strong>Cyfeirnod:</strong> @params("referenceId")</p>
+<h2 style="margin: 0 0 30px; font-size: 24px;">Pam eich bod yn cael yr e-bost hwn</h2>
+<p style="margin: 0 0 30px; font-size: 19px;">Darparwyd eich cyfeiriad e-bost wrth gofrestru. Rydym yn anfon e-byst cadarnhau pan fydd tystysgrif wedi’i chyflwyno.</p>
+<h2 style="margin: 0 0 30px; font-size: 24px;">Os oes angen help arnoch</h2>
+<p style="margin: 0 0 30px; font-size: 19px;">Os oes gennych Reolwr Cydymffurfiad Cwsmeriaid, cysylltwch â nhw’n uniongyrchol.</p>
+<p style="margin: 0 0 30px; font-size: 19px;">Os nad oes gennych Reolwr Cydymffurfiad Cwsmeriaid, e-bostiwch wmbc.saomailbox@@hmrc.gov.uk</p>
+<p style="margin: 0 0 30px; font-size: 19px;">O wasanaeth hysbysiad a thystysgrif Uwch-swyddog Cyfrifyddu CThEF</p>
+
+<hr style="margin: 30px 0;">
+
+<p style="margin: 0 0 30px; font-size: 19px;">Dear @params("contactName"),</p>
+<p style="margin: 0 0 30px; font-size: 19px;">@params("submitterName") has successfully submitted a certificate on behalf of @params("saoName"), the Senior Accounting Officer.</p>
+<h2 style="margin: 0 0 30px; font-size: 24px;">Submission details</h2>
+<p style="margin: 0 0 30px; font-size: 19px;"><strong>Date:</strong> @params("submittedDateTime") UK time<br><strong>Reference number:</strong> @params("referenceId")</p>
+<h2 style="margin: 0 0 30px; font-size: 24px;">Why you are receiving this email</h2>
+<p style="margin: 0 0 30px; font-size: 19px;">Your email address was provided during registration. We send confirmation emails when a certificate has been submitted.</p>
+<h2 style="margin: 0 0 30px; font-size: 24px;">If you need help</h2>
+<p style="margin: 0 0 30px; font-size: 19px;">If you have a Customer Compliance Manager, contact them directly.</p>
+<p style="margin: 0 0 30px; font-size: 19px;">If you do not have a Customer Compliance Manager, email wmbc.saomailbox@@hmrc.gov.uk</p>
+<p style="margin: 0 0 30px; font-size: 19px;">From the HMRC Senior Accounting Officer notification and certificate service</p>
+}
