@@ -1,0 +1,23 @@
+@(params: Map[String, Any])@{params("rcaspName")} removed as a reporting cryptoasset service provider
+
+Dear @{params("contactName")}
+
+You have removed the reporting cryptoasset service provider (RCASP) @{params("rcaspName")} from the cryptoasset reporting framework (CARF) service.
+
+RCASP
+     @{params("rcaspName")}
+RCASP ID
+     @{params("rcaspId")}
+
+You will not be able to see details of or update data that you have sent for this RCASP.
+
+Keep a copy of this email for your records.
+
+For security reasons, we have not included a link to the CARF service in this email.
+
+Why you are receiving this email
+We send a confirmation email to the contacts you provided. We have not sent an email to the RCASP you removed.
+
+From the HMRC Cryptoasset Reporting Framework (CARF) service.
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
