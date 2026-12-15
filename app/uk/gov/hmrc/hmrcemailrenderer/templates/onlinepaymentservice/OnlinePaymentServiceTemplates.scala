@@ -24,6 +24,15 @@ object OnlinePaymentServiceTemplates {
   lazy val templates: List[MessageTemplate] = cdsTemplates ++ Seq(
     // Card payments templates
     MessageTemplate.create(
+      templateId = "payment_successful_NiEuVat_with_clientName",
+      fromAddress = FromAddress.noReply("HMRC Online Payments"),
+      service = ServiceIdentifier.OnlinePaymentService,
+      subject = "HMRC payment confirmation",
+      plainTemplate = txt.payment_successful.f,
+      htmlTemplate = html.payment_successful.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
       templateId = "payment_successful",
       fromAddress = FromAddress.noReply("HMRC Online Payments"),
       service = ServiceIdentifier.OnlinePaymentService,
@@ -80,9 +89,9 @@ object OnlinePaymentServiceTemplates {
     ),
     MessageTemplate.create(
       templateId = "open_banking_payment_successful_class3Ni_multiple",
-      fromAddress = FromAddress.noReply("O Daliadau Ar-lein CThEF"),
+      fromAddress = FromAddress.noReply("HMRC Online Payments"),
       service = ServiceIdentifier.OnlinePaymentService,
-      subject = "Rydych wedi anfon taliad i CThEF",
+      subject = "You sent a payment to HMRC",
       plainTemplate = txt.open_banking_payment_successful.f,
       htmlTemplate = html.open_banking_payment_successful.f,
       priority = Some(MessagePriority.Urgent)
