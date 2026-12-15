@@ -1,0 +1,66 @@
+@*
+ * Copyright 2026 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@(params: Map[String, Any])
+Cyflwynwyd: Tystysgrif Uwch-swyddog Cyfrifyddu
+
+Annwyl @{params("saoName")}
+
+Mae @{params("submitterName")} wedi cyflwyno tystysgrif yn llwyddiannus ar eich rhan, yr Uwch-swyddog Cyfrifyddu.
+
+Manylion y cyflwyniad
+
+Dyddiad: @{params("submittedDateTime")} amser yn y DU
+Cyfeirnod: @{params("referenceId")}
+
+Pam eich bod yn cael yr e-bost hwn
+
+Cafodd eich cyfeiriad e-bost ei ddarparu wrth gyflwyno’r dystysgrif. Rydym yn anfon e-byst cadarnhau pan fydd tystysgrif wedi’i chyflwyno.
+
+Os oes angen help arnoch
+
+Os oes gennych Reolwr Cydymffurfiad Cwsmeriaid, cysylltwch â nhw’n uniongyrchol.
+
+Os nad oes gennych Reolwr Cydymffurfiad Cwsmeriaid, e-bostiwch wmbc.saomailbox@@hmrc.gov.uk
+
+O wasanaeth hysbysiad a thystysgrif Uwch-swyddog Cyfrifyddu CThEF
+
+---
+
+Submitted: Senior Accounting Officer certificate
+
+Dear @{params("saoName")}
+
+@{params("submitterName")} has successfully submitted a certificate on your behalf, as the Senior Accounting Officer.
+
+Submission details
+
+Date: @{params("submittedDateTime")} UK time
+Reference number: @{params("referenceId")}
+
+Why you are receiving this email
+
+Your email address was provided during certificate submission. We send confirmation emails when a certificate has been submitted.
+
+If you need help
+
+If you have a Customer Compliance Manager, contact them directly.
+
+If you do not have a Customer Compliance Manager, email wmbc.saomailbox@@hmrc.gov.uk
+
+From the HMRC Senior Accounting Officer notification and certificate service
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}

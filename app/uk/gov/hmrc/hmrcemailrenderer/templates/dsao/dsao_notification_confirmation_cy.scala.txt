@@ -1,0 +1,78 @@
+@*
+ * Copyright 2026 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@(params: Map[String, Any])
+Cyflwynwyd: Hysbysiad Uwch-swyddog Cyfrifyddu wedi’i gyflwyno
+
+Annwyl @{params("recipientName")}
+
+Mae @{params("companyName")} wedi cyflwyno hysbysiad yn cadarnhau’r Uwch-swyddog Cyfrifyddu a’r cwmnïau y mae’n gyfrifol amdanynt.
+
+Manylion y cyflwyniad
+
+Dyddiad: @{params("submittedDateTime")} amser yn y DU
+Cyfeirnod: @{params("referenceId")}
+
+Yr hyn y mae angen i chi ei wneud nesaf
+
+Mae’n rhaid i chi gyflwyno tystysgrif nawr.
+
+Mewngofnodwch i’ch cyfrif treth busnes CThEF i gael mynediad at y gwasanaeth.
+
+Pam eich bod yn cael yr e-bost hwn
+
+Darparwyd eich cyfeiriad e-bost wrth gofrestru. Rydym yn anfon e-byst cadarnhau pan fydd hysbysiad wedi’i gyflwyno.
+
+Os oes angen help arnoch
+
+Os oes gennych Reolwr Cydymffurfiad Cwsmeriaid, cysylltwch â nhw’n uniongyrchol.
+
+Os nad oes gennych Reolwr Cydymffurfiad Cwsmeriaid, e-bostiwch wmbc.saomailbox@@hmrc.gov.uk
+
+O wasanaeth hysbysiad a thystysgrif Uwch-swyddog Cyfrifyddu CThEF
+
+---
+
+Submitted: Senior Accounting Officer notification
+
+Dear @{params("recipientName")}
+
+@{params("companyName")} has submitted a notification confirming the Senior Accounting Officer and the companies they are responsible for.
+
+Submission details
+
+Date: @{params("submittedDateTime")} UK time
+Reference number: @{params("referenceId")}
+
+What you need to do next
+
+You must now submit a certificate.
+
+Sign in to your HMRC business tax account to access the service.
+
+Why you are receiving this email
+
+Your email address was provided during registration. We send confirmation emails when a notification has been submitted.
+
+If you need help
+
+If you have a Customer Compliance Manager, contact them directly.
+
+If you do not have a Customer Compliance Manager, email wmbc.saomailbox@@hmrc.gov.uk
+
+From the HMRC Senior Accounting Officer notification and certificate service
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}

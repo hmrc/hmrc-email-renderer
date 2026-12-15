@@ -77,6 +77,60 @@ object DsaoTemplates {
       plainTemplate = txt.dsao_certificate_confirmation_for_sao_to_contacts.f,
       htmlTemplate = html.dsao_certificate_confirmation_for_sao_to_contacts.f,
       priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "dsao_registration_confirmation_cy",
+      fromAddress = fromAddress,
+      service = SeniorAccountingOfficer,
+      subject = "Senior Accounting Officer registration",
+      plainTemplate = txt.dsao_registration_confirmation_cy.f,
+      htmlTemplate = html.dsao_registration_confirmation_cy.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "dsao_notification_confirmation_cy",
+      fromAddress = fromAddress,
+      service = SeniorAccountingOfficer,
+      subject = "Submitted: Senior Accounting Officer notification",
+      plainTemplate = txt.dsao_notification_confirmation_cy.f,
+      htmlTemplate = html.dsao_notification_confirmation_cy.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "dsao_certificate_confirmation_for_submitter_cy",
+      fromAddress = fromAddress,
+      service = SeniorAccountingOfficer,
+      subject = "Submitted: Senior Accounting Officer certificate",
+      plainTemplate = txt.dsao_certificate_confirmation_for_submitter_cy.f,
+      htmlTemplate = html.dsao_certificate_confirmation_for_submitter_cy.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "dsao_certificate_confirmation_for_submitter_sao_cy",
+      fromAddress = fromAddress,
+      service = SeniorAccountingOfficer,
+      subject = "Submitted: Senior Accounting Officer certificate",
+      plainTemplate = txt.dsao_certificate_confirmation_for_submitter_sao_cy.f,
+      htmlTemplate = html.dsao_certificate_confirmation_for_submitter_sao_cy.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "dsao_certificate_confirmation_for_sao_cy",
+      fromAddress = fromAddress,
+      service = SeniorAccountingOfficer,
+      subject = "Submitted: Senior Accounting Officer certificate",
+      plainTemplate = txt.dsao_certificate_confirmation_for_sao_cy.f,
+      htmlTemplate = html.dsao_certificate_confirmation_for_sao_cy.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "dsao_certificate_confirmation_for_sao_to_contacts_cy",
+      fromAddress = fromAddress,
+      service = SeniorAccountingOfficer,
+      subject = "Submitted: Senior Accounting Officer certificate",
+      plainTemplate = txt.dsao_certificate_confirmation_for_sao_to_contacts_cy.f,
+      htmlTemplate = html.dsao_certificate_confirmation_for_sao_to_contacts_cy.f,
+      priority = Some(MessagePriority.Urgent)
     )
   )
 }

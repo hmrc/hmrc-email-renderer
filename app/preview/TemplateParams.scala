@@ -109,6 +109,42 @@ object TemplateParams {
         "submittedDateTime" -> "11 April 2025 at 10:00am",
         "referenceId"       -> "SAOCER0123456789"
       ),
+      "dsao_registration_confirmation_cy" -> Map(
+        "recipientName"     -> "Richard Wilson",
+        "companyName"       -> "ABC Ltd",
+        "submittedDateTime" -> "17 January 2025 at 11:45am",
+        "referenceId"       -> "SAOREG0123456789"
+      ),
+      "dsao_notification_confirmation_cy" -> Map(
+        "recipientName"     -> "Richard Wilson",
+        "companyName"       -> "ABC Ltd",
+        "submittedDateTime" -> "22 March 2025 at 10:00am",
+        "referenceId"       -> "SAONOT0123456789"
+      ),
+      "dsao_certificate_confirmation_for_submitter_cy" -> Map(
+        "contactName"       -> "Richard Wilson",
+        "submitterName"     -> "Jane Smith",
+        "saoName"           -> "Richard Wilson",
+        "submittedDateTime" -> "11 April 2025 at 10:00am",
+        "referenceId"       -> "SAOCER0123456789"
+      ),
+      "dsao_certificate_confirmation_for_submitter_sao_cy" -> Map(
+        "submitterName"     -> "Jane Smith",
+        "saoName"           -> "Richard Wilson",
+        "submittedDateTime" -> "11 April 2025 at 10:00am",
+        "referenceId"       -> "SAOCER0123456789"
+      ),
+      "dsao_certificate_confirmation_for_sao_cy" -> Map(
+        "saoName"           -> "Richard Wilson",
+        "submittedDateTime" -> "11 April 2025 at 10:00am",
+        "referenceId"       -> "SAOCER0123456789"
+      ),
+      "dsao_certificate_confirmation_for_sao_to_contacts_cy" -> Map(
+        "contactName"       -> "Richard Wilson",
+        "saoName"           -> "Richard Wilson",
+        "submittedDateTime" -> "11 April 2025 at 10:00am",
+        "referenceId"       -> "SAOCER0123456789"
+      ),
       "client_rejected_authorisation_request" -> Map(
         "agencyName" -> "Agent 1",
         "clientName" -> "Client 2",
