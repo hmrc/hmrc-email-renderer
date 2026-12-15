@@ -1929,6 +1929,7 @@ object TemplateParams {
       )
     )
 }
+
 object TemplateParams2 {
   val exampleLinkWithRandomId = s"http://host:8080/your/link/${UUID.randomUUID}"
   val exampleParams = Map(
@@ -3578,6 +3579,7 @@ object TemplateParams2 {
     )
   )
 }
+
 object TemplateParams3 {
   val exampleParams = Map(
     "ecc_subscription_successful_cy" -> Map(
@@ -3590,6 +3592,12 @@ object TemplateParams3 {
       "taxType"    -> "Self Assessment",
       "reference"  -> "1234567890K",
       "amountPaid" -> "£123.45"
+    ),
+    "open_banking_payment_successful_niEuVat_with_clientName" -> Map(
+      "taxType"    -> "VAT Import One Stop Shop",
+      "reference"  -> "1234567890K",
+      "amountPaid" -> "£123.45",
+      "clientName" -> "Test Client"
     ),
     "open_banking_payment_successful_class3Ni_single" -> Map(
       "taxType"      -> "Voluntary Class 3 National Insurance",
@@ -3641,6 +3649,14 @@ object TemplateParams3 {
       "datePaymentSetUp"     -> "12 October 2027",
       "reference"            -> "1234567890K",
       "amountPaid"           -> "123.45"
+    ),
+    "open_banking_payment_successful_niEuVat_fdp_with_clientName" -> Map(
+      "taxType"              -> "VAT Import One Stop Shop",
+      "paymentScheduledDate" -> "22 October 2027",
+      "datePaymentSetUp"     -> "12 October 2027",
+      "reference"            -> "1234567890K",
+      "amountPaid"           -> "£123.45",
+      "clientName"           -> "Test Client"
     ),
     "open_banking_payment_successful_fdp_cy" -> Map(
       "taxType"              -> "Self Assessment",

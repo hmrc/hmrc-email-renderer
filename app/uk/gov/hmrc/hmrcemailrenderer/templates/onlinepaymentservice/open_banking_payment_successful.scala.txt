@@ -10,6 +10,9 @@ You have sent a payment to HMRC.
 
 Tax: @params("taxType")
 Payment reference: @params("reference")
+@params.get("clientName").map { clientName =>
+Client: @clientName
+}
 
 @if(numberOfRows == 1) {
 Tax year: @params("taxYear1")
