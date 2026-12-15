@@ -24,6 +24,15 @@ object ExportsTemplates {
 
   val templates = Seq(
     MessageTemplate.createWithDynamicSubject(
+      templateId = "sezdty_notification",
+      fromAddress = FromAddress.noReply("HMRC CDS Exports Team"),
+      service = ServiceIdentifier.Exports,
+      subject = params => s"Your goods for MRN ${params("mrn")} have been ${params("notificationStatus")}",
+      plainTemplate = txt.sezdtyNotification.f,
+      htmlTemplate = html.sezdtyNotification.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.createWithDynamicSubject(
       templateId = "dmsdet_notification",
       fromAddress = FromAddress.noReply("HMRC CDS Exports Team"),
       service = ServiceIdentifier.Exports,
