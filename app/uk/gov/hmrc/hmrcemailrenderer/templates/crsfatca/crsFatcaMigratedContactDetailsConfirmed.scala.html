@@ -1,0 +1,39 @@
+@*
+ * Copyright 2023 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@(params: Map[String, Any])
+
+@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, "Contact details confirmed for CRS and FATCA") {
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">Dear @{params("contactName")}</p>
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">You have confirmed your contact details for CRS and FATCA.</p>
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">For security reasons, we have not included a link to the service in this email.</p>
+
+  <h2 style="line-height: 1.315789474; font-size: 24px; margin: 0 0 30px 0;">Why you are receiving this email</h2>
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">We send a confirmation to the latest contacts you provided for @{params("businessName")}.</p>
+
+  <h2 style="line-height: 1.315789474; font-size: 24px; margin: 0 0 30px 0;">If you need help</h2>
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">You can email aeoi.enquiries@@hmrc.gov.uk for help.</p>
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">For more information, you can visit GOV.UK and search for 'CRS and FATCA'.</p>
+
+  <p style="font-size: 20px; line-height: 1.315789474; margin: 0 0 30px 0;">From the HMRC CRS and FATCA service</p>
+
+}

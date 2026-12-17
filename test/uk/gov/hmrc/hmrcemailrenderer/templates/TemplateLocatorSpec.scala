@@ -334,6 +334,7 @@ class TemplateLocatorSpec extends AnyWordSpecLike with should.Matchers with Opti
         "crs_fatca_file_upload_unsuccessful",
         "crs_fatca_fi_upload_successful",
         "crs_fatca_user_upload_successful",
+        "crs_fatca_migrated_contact_details_confirmed",
         "cc_registration_email",
         "cca_enrolment_confirmation",
         "cca_enrolment_confirmation_agent",
