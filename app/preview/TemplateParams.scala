@@ -431,6 +431,11 @@ object TemplateParams {
         "emailAddress"     -> "test.person@hmrc.gov.uk",
         "role"             -> "Admin"
       ),
+      "apiSubscriptionToMtdApiConfirmation" -> Map(
+        "apiCategory"      -> "Income Tax",
+        "serviceGuideLink" -> exampleLinkWithRandomId,
+        "applicationName"  -> "Test Application"
+      ),
       "ppnsCallbackUrlChangedNotification" -> Map(
         "applicationName" -> "Test Application",
         "dateOfChange"    -> "28 October 2020",

@@ -1,0 +1,16 @@
+@(params: Map[String, Any])Your application has subscribed to the @{params("apiCategory")} MTD API
+
+Your application @{params("applicationName")} has subscribed to the @{params("apiCategory")} Making Tax Digital (MTD) API in the sandbox environment. You can now test your software using sample data.
+
+What you need to do next
+
+Before requesting production credentials, you must:
+
+review the Making Tax Digital for @{params("apiCategory")} service guide @{params("serviceGuideLink")}
+test the APIs your software will use
+make sure you understand the API responses
+prepare information you will need for your production credential request
+
+Only request production credentials when you are ready to use the APIs in the production environment.
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
