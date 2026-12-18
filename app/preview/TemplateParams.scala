@@ -432,7 +432,7 @@ object TemplateParams {
         "role"             -> "Admin"
       ),
       "apiSubscriptionToMtdApiConfirmation" -> Map(
-        "apiCategory" -> "Income Tax",
+        "apiCategory"      -> "Income Tax",
         "serviceGuideLink" -> exampleLinkWithRandomId,
         "applicationName"  -> "Test Application"
       ),
