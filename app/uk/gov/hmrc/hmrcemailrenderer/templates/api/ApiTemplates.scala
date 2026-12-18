@@ -397,6 +397,15 @@ object ApiTemplates {
       plainTemplate = txt.apiChangeOfResponsibleIndividual.f,
       htmlTemplate = html.apiChangeOfResponsibleIndividual.f,
       priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.createWithDynamicFromAddress(
+      templateId = "apiSubscriptionToMtdApiConfirmation",
+      fromAddress = extractFromAddress,
+      service = ApiDeveloperHub,
+      subject = "Your application has subscribed to an MTD API",
+      plainTemplate = txt.apiSubscriptionToMtdApiConfirmation.f,
+      htmlTemplate = html.apiSubscriptionToMtdApiConfirmation.f,
+      priority = Some(MessagePriority.Standard)
     )
   )
 }
