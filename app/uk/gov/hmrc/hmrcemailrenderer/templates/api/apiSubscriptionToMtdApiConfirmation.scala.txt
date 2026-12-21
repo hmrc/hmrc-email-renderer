@@ -1,4 +1,6 @@
-@(params: Map[String, Any])Your application has subscribed to the @{params("apiCategory")} MTD API
+@(params: Map[String, Any])Your application is subscribed to the @{params("apiCategory")} MTD API
+
+Dear customer,
 
 Your application @{params("applicationName")} has subscribed to the @{params("apiCategory")} Making Tax Digital (MTD) API in the sandbox environment. You can now test your software using sample data.
 

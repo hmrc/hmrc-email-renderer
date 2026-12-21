@@ -15,7 +15,8 @@
  *@
 
 @(params: Map[String, Any])
-@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, s"Your application has subscribed to the ${params("apiCategory")} MTD API") {
+@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, s"Your application is subscribed to the ${params("apiCategory")} MTD API") {
+<p style="margin: 0 0 30px; font-size: 19px;">Dear customer,</p>
 <p style="margin: 0 0 30px; font-size: 19px;">Your application <strong>@{params("applicationName")}</strong> has subscribed to the @{params("apiCategory")} Making Tax Digital (MTD) API in the sandbox environment. You can now test your software using sample data.</p>
 <p style="margin: 0 0 30px; font-size: 19px;"><strong>What you need to do next</strong></p>
 <p style="margin: 0 0 30px; font-size: 19px;">Before requesting production credentials, you must:</p>
