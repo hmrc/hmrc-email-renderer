@@ -837,6 +837,10 @@ object TemplateParams {
         "reportType"       -> "Nil report",
         "isFIUser"         -> "true"
       ),
+      "crs_fatca_migrated_contact_details_confirmed" -> Map(
+        "contactName"  -> "Ashley Smith",
+        "businessName" -> "UserBusinessName"
+      ),
       "carf_registration_successful" -> Map(
         "name"          -> "Ashley Smith",
         "carfReference" -> "XXCAR0012345678"

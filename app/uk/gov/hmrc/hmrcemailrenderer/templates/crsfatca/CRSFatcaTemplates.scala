@@ -61,6 +61,16 @@ object CRSFatcaTemplates {
       plainTemplate = txt.crsFatcaUserFileUploadSuccess.f,
       htmlTemplate = html.crsFatcaUserFileUploadSuccess.f,
       priority = Some(MessagePriority.Urgent)
+    ),
+    // CRS and FATCA MIGRATED USER CONTACT DETAILS
+    MessageTemplate.create(
+      templateId = "crs_fatca_migrated_contact_details_confirmed",
+      fromAddress = govUkTeamAddress,
+      service = CRSFATCA,
+      subject = "Contact details confirmed for CRS and FATCA",
+      plainTemplate = txt.crsFatcaMigratedContactDetailsConfirmed.f,
+      htmlTemplate = html.crsFatcaMigratedContactDetailsConfirmed.f,
+      priority = Some(MessagePriority.Urgent)
     )
   )
 

@@ -1,0 +1,24 @@
+@(params: Map[String, Any])
+
+Contact details confirmed for CRS and FATCA
+
+
+Dear @{params("contactName")}
+
+You have confirmed your contact details for CRS and FATCA.
+
+For security reasons, we have not included a link to the service in this email.
+
+Why you are receiving this email
+
+We send a confirmation to the latest contacts you provided for @{params("businessName")}.
+
+If you need help
+
+You can email aeoi.enquiries@@hmrc.gov.uk for help.
+
+For more information, you can visit GOV.UK and search for ‘CRS and FATCA’.
+
+From the HMRC CRS and FATCA service
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
