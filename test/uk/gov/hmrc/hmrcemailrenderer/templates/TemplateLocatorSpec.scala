@@ -193,6 +193,8 @@ class TemplateLocatorSpec extends AnyWordSpecLike with should.Matchers with Opti
         "agent_registration_application_expired_cy",
         "agent_registration_application_deleted",
         "agent_registration_application_deleted_cy",
+        "agent_registration_application_fixable_failure_expiry_reminder",
+        "agent_registration_application_fixable_failure_expired",
         "agent_rejects_mandate",
         "agent_removes_mandate",
         "agent_self_auth_activates_mandate",

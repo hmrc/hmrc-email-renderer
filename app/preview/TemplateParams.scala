@@ -221,6 +221,15 @@ object TemplateParams {
         "agentName"      -> "Taylor Reed",
         "applicationRef" -> "PKKAHJD3K"
       ),
+      "agent_registration_application_fixable_failure_expiry_reminder" -> Map(
+        "agentName"      -> "Taylor Reed",
+        "applicationRef" -> "ABC12345",
+        "expiryDate"     -> "20 December 2026"
+      ),
+      "agent_registration_application_fixable_failure_expired" -> Map(
+        "agentName"      -> "Taylor Reed",
+        "applicationRef" -> "ABC12345"
+      ),
       "agent_invitations_about_to_expire" -> Map(
         "agencyName"          -> "My Tax Agency",
         "numberOfInvitations" -> "22",

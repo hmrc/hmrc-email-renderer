@@ -1,0 +1,22 @@
+@(params: Map[String, Any])Update to your agent services account application
+
+Dear @params("agentName")
+
+Your application @params("applicationRef") for an agent services account will expire on @params("expiryDate").
+
+If you still want to apply for an agent services account, you need to sign in and complete the actions to meet the registration conditions.
+
+If you sign in after that date, you can delete the application and apply again.
+
+How to sign in to your account complete the actions
+
+1. Go to GOV.UK and search for ‘Apply for an agent services account’.
+2. In the section How long this process takes select the link ‘Check the progress of an existing application’.
+3. Sign in with the agent details you used when you made the application.
+4. On the page you see when you have signed in, select ‘View actions to take’ and follow the instructions.
+
+Why you are receiving this email
+
+We send an email 10 days before an application is due to expire.
+
+From HMRC Agent Services

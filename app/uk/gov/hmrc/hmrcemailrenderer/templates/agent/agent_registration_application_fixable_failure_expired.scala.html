@@ -1,0 +1,58 @@
+@*
+ * Copyright 2026 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@(params: Map[String, Any])
+
+@agentName = {@params("agentName")}
+@applicationRef = {@params("applicationRef")}
+
+@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, "Update to your agent services account application") {
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 15px 0;">Dear @agentName</p>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">Your application <strong>@applicationRef</strong> for an agent services account has expired.</p>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">You did not complete the actions by the date we gave you.</p>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">You can:</p>
+
+<ol style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">
+    <li>delete your application and apply again</li>
+    <li>ask for a review or appeal the decision</li>
+</ol>
+
+<h2 style="font-size: 24px; line-height: 1.25; margin: 0 0 15px 0;">How to delete your application and apply again</h2>
+
+<ol style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">
+    <li>Go to GOV.UK and search for ‘Apply for an agent services account’.</li>
+    <li>In the section How long this process takes select the link ‘Check the progress of an existing application’.</li>
+    <li>Sign in with the agent details you used when you made the application.</li>
+    <li>On the page you see when you have signed in, select ‘Delete and apply again’.</li>
+</ol>
+
+<h2 style="font-size: 24px; line-height: 1.25; margin: 0 0 15px 0;">How to ask for a review or appeal the decision</h2>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">Go to GOV.UK and search for ‘If you disagree with HMRC's decision about your tax adviser registration’.</p>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">We have kept a record of all the information we used to make the decision.</p>
+
+<h2 style="font-size: 24px; line-height: 1.25; margin: 0 0 15px 0;">Why you are receiving this email</h2>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">We send an email when an application has expired.</p>
+
+<p style="font-size: 19px; line-height: 1.315789474; margin: 0 0 30px 0;">From HMRC Agent Services</p>
+
+}
