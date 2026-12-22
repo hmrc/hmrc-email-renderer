@@ -1,5 +1,5 @@
 @*
- * Copyright 2023 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,15 +16,13 @@
 
 @(params: Map[String, Any])
 
-@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, "Report Inheritance Tax on a Pension – confirmation of submission") {
+@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, "") {
 
 <p style="margin:0 0 30px; font-size: 20px">Dear @{params("userName").toString}</p>
 
 <p style="margin:0 0 30px; font-size: 20px">This email confirms that you successfully submitted an Inheritance Tax on a Pension report.</p>
 
-<p style="margin:0 0 30px; font-size: 20px">The payment reference number for this report:</p>
-
-<p style="font-weight: bold; font-size: 20px">@{params("paymentReference").toString}</p>
+<p style="margin:0 0 30px; font-size: 20px">The payment reference number for this report: <strong>@{params("paymentReference").toString}</strong></p>
 
 <p style="margin:0 0 30px; font-size: 20px">You will need to use this payment reference number when paying the tax.</p>
 

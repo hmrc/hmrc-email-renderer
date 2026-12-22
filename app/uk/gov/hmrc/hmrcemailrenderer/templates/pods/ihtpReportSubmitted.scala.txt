@@ -1,14 +1,10 @@
 @(params: Map[String, Any])
 
-Report Inheritance Tax on a Pension – confirmation of submission
-
 Dear @{params("userName").toString}
 
 This email confirms that you successfully submitted an Inheritance Tax on a Pension report.
 
-The payment reference number for this report:
-
-@{params("paymentReference").toString}
+The payment reference number for this report: @{params("paymentReference").toString}
 
 You will need to use this payment reference number when paying the tax.
 
