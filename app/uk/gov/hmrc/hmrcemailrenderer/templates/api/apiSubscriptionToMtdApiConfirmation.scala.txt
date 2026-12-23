@@ -15,4 +15,7 @@ prepare information you will need for your production credential request
 
 Only request production credentials when you are ready to use the APIs in the production environment.
 
+Why you are receiving this email
+We sent you this email to confirm your application's subscription to the @{params("apiCategory")} MTD API.
+
 @{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
