@@ -212,6 +212,24 @@ object AgentTemplates {
       htmlTemplate = html.agent_registration_application_deleted_cy.f,
       priority = Some(MessagePriority.Urgent)
     ),
+    MessageTemplate.create(
+      templateId = "agent_registration_application_fixable_failure_expiry_reminder",
+      fromAddress = FromAddress.noReply("HMRC Agent Services"),
+      service = Agent,
+      subject = "Update to your agent services account application",
+      plainTemplate = txt.agent_registration_application_fixable_failure_expiry_reminder.f,
+      htmlTemplate = html.agent_registration_application_fixable_failure_expiry_reminder.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
+    MessageTemplate.create(
+      templateId = "agent_registration_application_fixable_failure_expired",
+      fromAddress = FromAddress.noReply("HMRC Agent Services"),
+      service = Agent,
+      subject = "Update to your agent services account application",
+      plainTemplate = txt.agent_registration_application_fixable_failure_expired.f,
+      htmlTemplate = html.agent_registration_application_fixable_failure_expired.f,
+      priority = Some(MessagePriority.Urgent)
+    ),
     MessageTemplate.createWithDynamicSubject(
       templateId = "agent_services_subscription_complete",
       fromAddress = FromAddress.noReply("HMRC Agent Services"),

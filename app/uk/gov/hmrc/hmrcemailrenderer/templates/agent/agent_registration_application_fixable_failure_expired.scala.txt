@@ -1,0 +1,31 @@
+@(params: Map[String, Any])Update to your agent services account application
+
+Dear @params("agentName")
+
+Your application @params("applicationRef") for an agent services account has expired.
+
+You did not complete the actions by the date we gave you.
+
+You can:
+
+1. delete your application and apply again
+2. ask for a review or appeal the decision
+
+How to delete your application and apply again
+
+1. Go to GOV.UK and search for ‘Apply for an agent services account’.
+2. In the section How long this process takes select the link ‘Check the progress of an existing application’.
+3. Sign in with the agent details you used when you made the application.
+4. On the page you see when you have signed in, select ‘Delete and apply again’.
+
+How to ask for a review or appeal the decision
+
+Go to GOV.UK and search for ‘If you disagree with HMRC's decision about your tax adviser registration’.
+
+We have kept a record of all the information we used to make the decision.
+
+Why you are receiving this email
+
+We send an email when an application has expired.
+
+From HMRC Agent Services
