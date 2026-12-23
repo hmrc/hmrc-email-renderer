@@ -8,8 +8,6 @@ The payment reference number for this report: @{params("paymentReference").toStr
 
 You will need to use this payment reference number when paying the tax.
 
-Find how to pay this tax: https://www.gov.uk/paying-inheritance-tax.
-
 From HMRC Pension Services
 
 @{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
