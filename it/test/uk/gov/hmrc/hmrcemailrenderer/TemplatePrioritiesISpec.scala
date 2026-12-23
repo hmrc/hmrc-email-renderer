@@ -794,6 +794,48 @@ class TemplatePrioritiesISpec
           "referenceId"       -> "SAOCER0123456789"
         )
       ),
+      (
+        "dsao_notification_confirmation_cy",
+        Map(
+          "recipientName"     -> "Richard Wilson",
+          "companyName"       -> "ABC Ltd",
+          "submittedDateTime" -> "17 January 2025 at 11:45am",
+          "referenceId"       -> "SAONOT0123456789"
+        )
+      ),
+      (
+        "dsao_certificate_confirmation_for_submitter_cy",
+        Map(
+          "contactName"       -> "Richard Wilson",
+          "submitterName"     -> "Jane Smith",
+          "saoName"           -> "Richard Wilson",
+          "submittedDateTime" -> "17 January 2025 at 11:45am",
+          "referenceId"       -> "SAOCER0123456789"
+        )
+      ),
+      "dsao_certificate_confirmation_for_submitter_sao_cy" -> Map(
+        "submitterName"     -> "Jane Smith",
+        "saoName"           -> "Richard Wilson",
+        "submittedDateTime" -> "17 January 2025 at 11:45am",
+        "referenceId"       -> "SAOCER0123456789"
+      ),
+      (
+        "dsao_certificate_confirmation_for_sao_cy",
+        Map(
+          "saoName"           -> "Richard Wilson",
+          "submittedDateTime" -> "17 January 2025 at 11:45am",
+          "referenceId"       -> "SAOCER0123456789"
+        )
+      ),
+      (
+        "dsao_certificate_confirmation_for_sao_to_contacts_cy",
+        Map(
+          "contactName"       -> "Richard Wilson",
+          "saoName"           -> "Richard Wilson",
+          "submittedDateTime" -> "17 January 2025 at 11:45am",
+          "referenceId"       -> "SAOCER0123456789"
+        )
+      ),
       ("newMessageAlert_SA316", Map.empty)
     )
 
