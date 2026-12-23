@@ -1,0 +1,33 @@
+@*
+ * Copyright 2026 HM Revenue & Customs
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ *@
+
+@(params: Map[String, Any])
+@uk.gov.hmrc.hmrcemailrenderer.templates.helpers.html.template_main(params, s"Your application is subscribed to the ${params("apiCategory")} MTD API") {
+<p style="margin: 0 0 30px; font-size: 19px;">Dear customer,</p>
+<p style="margin: 0 0 30px; font-size: 19px;">Your application <strong>@{params("applicationName")}</strong> has subscribed to the @{params("apiCategory")} Making Tax Digital (MTD) API in the sandbox environment. You can now test your software using sample data.</p>
+<p style="margin: 0 0 30px; font-size: 19px;"><strong>What you need to do next</strong></p>
+<p style="margin: 0 0 30px; font-size: 19px;">Before requesting production credentials, you must:</p>
+<ul style="margin: 0 0 30px; font-size: 19px;">
+ <li>review the <a href="@{params("serviceGuideLink")}" style="color: #005EA5;">Making Tax Digital for @{params("apiCategory")} service guide</a></li>
+ <li>test the APIs your software will use</li>
+ <li>make sure you understand the API responses</li>
+ <li>prepare information you will need for your production credential request</li>
+</ul>
+<p style="margin: 0 0 30px; font-size: 19px;">Only request production credentials when you are ready to use the APIs in the production environment.</p>
+<p style="margin: 0 0 30px; font-size: 19px;"><strong>Why you are receiving this email</strong></p>
+<p style="margin: 0 0 30px; font-size: 19px;">We sent you this email to confirm your application's subscription to the @{params("apiCategory")} MTD API.</p>
+<p style="margin: 0 0 30px; font-size: 19px;">From HMRC @{params.getOrElse("developerHubTitle", "Developer Hub")}</p>
+}

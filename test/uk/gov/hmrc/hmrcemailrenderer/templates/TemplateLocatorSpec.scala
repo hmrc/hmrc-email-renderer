@@ -260,6 +260,7 @@ class TemplateLocatorSpec extends AnyWordSpecLike with should.Matchers with Opti
         "apiStatusChangedNotification",
         "apiVerifyResponsibleIndividual",
         "apiVerifyResponsibleIndividualUpdate",
+        "apiSubscriptionToMtdApiConfirmation",
         "ars_notification_template",
         "awrs_email_verification",
         "awrs_notification_template_app_change",
