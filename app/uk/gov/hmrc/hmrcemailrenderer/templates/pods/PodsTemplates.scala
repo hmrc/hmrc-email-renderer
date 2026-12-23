@@ -229,6 +229,15 @@ object PodsTemplates {
       htmlTemplate = html.pensionSchemeReturnSubmitted.f,
       priority = Some(MessagePriority.Standard)
     ),
+    MessageTemplate.create(
+      templateId = "pods_ihtp_report_submitted",
+      fromAddress = govUkTeamAddress,
+      service = PODS,
+      subject = "Report Inheritance Tax on a Pension – confirmation of submission",
+      plainTemplate = txt.ihtpReportSubmitted.f,
+      htmlTemplate = html.ihtpReportSubmitted.f,
+      priority = Some(MessagePriority.Standard)
+    ),
     MessageTemplate.createWithDynamicSubject(
       templateId = "pods_pension_scheme_return_sipp_submitted",
       fromAddress = govUkTeamAddress,
