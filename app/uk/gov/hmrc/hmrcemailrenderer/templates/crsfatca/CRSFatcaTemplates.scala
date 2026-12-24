@@ -71,6 +71,25 @@ object CRSFatcaTemplates {
       plainTemplate = txt.crsFatcaMigratedContactDetailsConfirmed.f,
       htmlTemplate = html.crsFatcaMigratedContactDetailsConfirmed.f,
       priority = Some(MessagePriority.Urgent)
+    ),
+    // CRS and FATCA ADD FI
+    MessageTemplate.create(
+      templateId = "crs_fatca_add_fi",
+      fromAddress = govUkTeamAddress,
+      service = CRSFATCA,
+      subject = "Financial institution added for CRS and FATCA",
+      plainTemplate = txt.crsFatcaAddFi.f,
+      htmlTemplate = html.crsFatcaAddFi.f,
+      priority = Some(MessagePriority.Urgent)
+    ), // CRS and FATCA ADD FI USER
+    MessageTemplate.create(
+      templateId = "crs_fatca_add_fi_user",
+      fromAddress = govUkTeamAddress,
+      service = CRSFATCA,
+      subject = "Financial institution added for CRS and FATCA",
+      plainTemplate = txt.crsFatcaAddFiUser.f,
+      htmlTemplate = html.crsFatcaAddFiUser.f,
+      priority = Some(MessagePriority.Urgent)
     )
   )
 

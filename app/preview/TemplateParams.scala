@@ -846,6 +846,18 @@ object TemplateParams {
         "contactName"  -> "Ashley Smith",
         "businessName" -> "UserBusinessName"
       ),
+      "crs_fatca_add_fi" -> Map(
+        "contactName"   -> "Ashley Smith",
+        "businessName"  -> "UserBusinessName",
+        "reportingName" -> "FI Name"
+      ),
+      "crs_fatca_add_fi_user" -> Map(
+        "contactName"      -> "Ashley Smith",
+        "businessName"     -> "UserBusinessName",
+        "reportingName"    -> "FIName",
+        "reportingFIName"  -> "reporting FI Name",
+        "sendingCompanyIN" -> "1234567890"
+      ),
       "carf_registration_successful" -> Map(
         "name"          -> "Ashley Smith",
         "carfReference" -> "XXCAR0012345678"
