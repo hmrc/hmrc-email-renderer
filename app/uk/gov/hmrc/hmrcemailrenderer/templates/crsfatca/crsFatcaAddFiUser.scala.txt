@@ -1,0 +1,36 @@
+@(params: Map[String, Any])
+
+@{params("reportingName")} financial institution added for CRS and FATCA
+
+Dear @{params("contactName")}
+
+You have added the financial institution @{params("reportingName")} for CRS and FATCA reporting.
+
+Financial institution (ReportingFI Name)
+     @{params("reportingFIName")}
+FI ID (SendingCompanyIN)
+     @{params("sendingCompanyIN")}
+
+You will need to provide this FI ID in every file you send to HMRC for @{params("reportingName")}.
+
+Keep a copy of this email for your records.
+
+For security reasons, we have not included a link to the service in this email.
+
+What you can do next
+You can now send CRS and FATCA reports for @{params("reportingName")}.
+
+Why you are receiving this email
+
+We send a confirmation to the contacts you provided for @{params("businessName")} and for @{params("reportingName")}.
+
+If you need help
+
+You can email aeoi.enquiries@@hmrc.gov.uk for help.
+
+For more information, you can visit GOV.UK and search for ‘CRS and FATCA’.
+
+From the HMRC CRS and FATCA service
+
+
+@{uk.gov.hmrc.hmrcemailrenderer.templates.helpers.txt.template_footer()}
